@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "68874346889",
+    "project_id": "ajp-access",
+    "storage_bucket": "ajp-access.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:68874346889:android:f670f8058035e4aafc4158",
+        "android_client_info": {
+          "package_name": "com.example.kirim_cepat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGDhQT2sArxYZxXw2b1Ff59bFVblG2VQM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

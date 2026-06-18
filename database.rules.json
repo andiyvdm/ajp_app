@@ -1,0 +1,11 @@
+{
+  "rules": {
+    "delivery_units": {
+      ".read": "auth != null",
+      ".write": "auth != null",
+      "$unitId": {
+        ".validate": "newData.hasChildren(['city', 'province', 'driver_name', 'driver_phone', 'unit_type', 'plate_number', 'latitude', 'longitude', 'status'])"
+      }
+    }
+  }
+}

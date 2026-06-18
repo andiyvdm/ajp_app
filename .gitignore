@@ -1,0 +1,46 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Android generated/local
+android/local.properties
+android/.gradle/
+
+# iOS generated/local
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Pods/
+
+# macOS generated/local
+macos/Pods/
+
+# Node / Firebase Functions
+node_modules/
+
+# IDE/editor
+.idea/
+.vscode/
+*.iml
+
+# OS/archive noise
+.DS_Store
+**/.DS_Store
+__MACOSX/
+
+# Logs and temporary files
+*.log
+firebase-debug.log
+firebase-debug.*.log
+*.local
+
+# Secrets/env files
+.env
+.env.*
+
+# Firebase local cache
+.firebase/
